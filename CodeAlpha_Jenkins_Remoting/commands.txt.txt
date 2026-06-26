@@ -1,0 +1,10 @@
+mkdir C:\JenkinsAgent
+cd C:\JenkinsAgent
+
+curl.exe -sO http://localhost:8080/jnlpJars/agent.jar
+
+java -jar agent.jar -url http://localhost:8080/ ^
+-secret YOUR_SECRET ^
+-name agent1 ^
+-webSocket ^
+-workDir "C:\JenkinsAgent"
